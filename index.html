@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hela Hub (හෙළ හබ්) – Rent Traditional Sri Lankan Items</title>
+  <meta name="description" content="Hela Hub is a peer-to-peer rental app connecting owners and renters of traditional Sri Lankan items: masks, sesath, muthu kuda, jewellery, drums and more.">
+  <meta property="og:title" content="Hela Hub – The Traditional Rental Space">
+  <meta property="og:description" content="Discover, share and celebrate Sri Lankan heritage.">
+  <meta property="og:image" content="assets/logo.jpeg">
+  <meta name="theme-color" content="#4a0e1c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Noto+Sans+Sinhala:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mask" viewBox="0 0 48 48"><path d="M24 4c-8 0-14 6-14 15 0 9 5 21 14 25 9-4 14-16 14-25C38 10 32 4 24 4z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="18" cy="20" r="3"/><circle cx="30" cy="20" r="3"/><path d="M17 32q7 5 14 0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-drum" viewBox="0 0 48 48"><ellipse cx="24" cy="14" rx="14" ry="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M10 14v18c0 3 6 6 14 6s14-3 14-6V14M14 19l6 18M34 19l-6 18M24 20v18" fill="none" stroke="currentColor" stroke-width="2.5"/></symbol>
+  <symbol id="i-lamp" viewBox="0 0 48 48"><path d="M8 30h32l-4 10H12zM14 30q10-4 20 0M24 6c4 5 4 9 0 12-4-3-4-7 0-12z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ring" viewBox="0 0 48 48"><circle cx="24" cy="28" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M18 11l6-5 6 5-6 6z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-kuda" viewBox="0 0 48 48"><path d="M4 26C6 12 42 12 44 26zM24 26v16M24 42q4 3 7-1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M10 26v5M17 26v5M24 26v5M31 26v5M38 26v5" stroke="currentColor" stroke-width="2.5"/></symbol>
+  <symbol id="i-cloth" viewBox="0 0 48 48"><path d="M16 6l-10 8 6 6 4-3v25h16V17l4 3 6-6-10-8q-8 6-16 0z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 48 48"><circle cx="21" cy="21" r="12" fill="none" stroke="currentColor" stroke-width="3"/><path d="M30 30l12 12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 25l7 7 12-14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><path d="M6 10h36v24H22l-10 8v-8H6z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M6 19h36M15 4v9M33 4v9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-list" viewBox="0 0 48 48"><path d="M16 12h26M16 24h26M16 36h26" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="7" cy="12" r="2.5"/><circle cx="7" cy="24" r="2.5"/><circle cx="7" cy="36" r="2.5"/></symbol>
+  <symbol id="i-coin" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="currentColor" stroke-width="3"/><path d="M24 12v24M30 18q-3-3-7-2t-4 4 5 4 5 4-4 4-8-1" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-share" viewBox="0 0 48 48"><circle cx="12" cy="24" r="5"/><circle cx="36" cy="12" r="5"/><circle cx="36" cy="36" r="5"/><path d="M16 22l16-8M16 26l16 8" stroke="currentColor" stroke-width="2.5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 48 48"><path d="M24 42S6 30 6 17a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 13-18 25-18 25z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 48 48"><rect x="13" y="4" width="22" height="40" rx="5" fill="none" stroke="currentColor" stroke-width="3"/><path d="M21 38h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <pattern id="p-rosette" width="40" height="40" patternUnits="userSpaceOnUse"><g fill="none" stroke="currentColor" stroke-width="1"><circle cx="20" cy="20" r="14"/><circle cx="20" cy="20" r="7"/><path d="M20 6v28M6 20h28M10 10l20 20M30 10L10 30"/></g></pattern>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="wrap nav__in">
+    <a class="brand" href="#home" aria-label="Hela Hub home">
+      <img src="assets/logo.jpeg" alt="Hela Hub logo" width="44" height="44">
+      <span><b class="si">හෙළ හබ්</b><small>HELA HUB</small></span>
+    </a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="menu" aria-label="Main">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#categories">Categories</a><a href="#how">How It Works</a><a href="#preview">App Preview</a>
+      <a class="btn btn--gold btn--sm" href="#download">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO -->
+<section class="hero" id="home">
+  <svg class="pattern" aria-hidden="true"><rect width="100%" height="100%" fill="url(#p-rosette)"/></svg>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <p class="hero__brand"><span class="si">හෙළ හබ්</span> HELA HUB</p>
+      <h1>Discover, Share &amp; Celebrate Sri Lankan Heritage.</h1>
+      <p class="lead">Hela Hub is a peer-to-peer rental app. Owners of traditional Sri Lankan items lend them out and earn. Anyone who needs them for an event or performance can rent them.</p>
+      <div class="actions">
+        <a class="btn btn--gold" href="#download">Download the App</a>
+        <a class="btn btn--ghost" href="#how">Explore How It Works</a>
+      </div>
+      <p class="tag">The Traditional Rental Space</p>
+    </div>
+
+    <div class="hero__visual">
+      <div class="phone phone--lg">
+        <div class="screen screen--splash" data-src="assets/screens/home.png">
+          <img src="assets/logo.jpeg" alt="Hela Hub app splash screen (placeholder)">
+        </div>
+      </div>
+      <div class="chip chip--a"><img src="assets/images/masks_1.jpg" alt="Fire mask" width="38" height="38" loading="lazy">Masks</div>
+      <div class="chip chip--b"><img src="assets/images/traditionalitem3_1.jpg" alt="Pearl-decorated umbrella" width="38" height="38" loading="lazy">Muthu kuda</div>
+      <div class="chip chip--c"><img src="assets/images/traditionalitem2_1.jpg" alt="Brass oil lamp" width="38" height="38" loading="lazy">Brass lamps</div>
+      <div class="chip chip--d"><img src="assets/images/accessories.jpg" alt="Golden headpiece" width="38" height="38" loading="lazy">Accessories</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="section" id="about">
+  <div class="wrap split">
+    <div class="collage">
+      <div class="ph ph--tall"><img src="assets/images/mask_2.jpg" alt="Traditional Sri Lankan mask worn at a perahera" loading="lazy"></div>
+      <div class="ph"><img src="assets/images/drums.jpg" alt="Handmade Sri Lankan drums on display" loading="lazy"></div>
+    </div>
+    <div class="about__text">
+      <h2>Bringing Sri Lankan Heritage Closer to Everyone</h2>
+      <p>Hela Hub is a peer-to-peer rental platform that brings Sri Lankan heritage and tradition closer to everyone. From traditional masks, sesath, muthu kuda and jewellery to musical instruments and other cultural treasures, Hela Hub connects individuals who have these unique items with those looking to rent them. Whether it's for a cultural celebration, a traditional performance, a school event or a special occasion, Hela Hub makes discovering and renting authentic Sri Lankan traditional items easier and more accessible, while giving owners an opportunity to share and earn from their belongings.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. CATEGORIES -->
+<section class="section section--tint" id="categories">
+  <div class="wrap">
+    <h2 class="center">Explore Our Categories</h2>
+    <div class="cats">
+      <a class="cat" href="#download"><img src="assets/images/masks_1.jpg" alt="Painted traditional Sri Lankan mask" loading="lazy"><svg><use href="#i-mask"/></svg><h3>Traditional Masks</h3></a>
+      <a class="cat" href="#download"><img src="assets/images/intruments_1.jpg" alt="Drummer playing a traditional geta beraya" loading="lazy"><svg><use href="#i-drum"/></svg><h3>Musical Instruments</h3></a>
+      <a class="cat" href="#download"><img src="assets/images/decorations_1.jpg" alt="Golden peacock stage decoration" loading="lazy"><svg><use href="#i-lamp"/></svg><h3>Cultural Decorations</h3></a>
+      <a class="cat" href="#download"><img src="assets/images/accessories.jpg" alt="Golden jewelled headpiece" loading="lazy"><svg><use href="#i-ring"/></svg><h3>Traditional Jewellery</h3></a>
+      <a class="cat" href="#download"><img src="assets/images/ceremonial_1.jpg" alt="Ceremonial decorated disc and pole" loading="lazy"><svg><use href="#i-kuda"/></svg><h3>Ceremonial Accessories</h3></a>
+      <a class="cat" href="#download"><img src="assets/images/costumes_1.jpg" alt="Red traditional dance costume with mask" loading="lazy"><svg><use href="#i-cloth"/></svg><h3>Traditional Costumes</h3></a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HOW IT WORKS -->
+<section class="section" id="how">
+  <div class="wrap">
+    <h2 class="center">How Does Hela Hub Work?</h2>
+    <div class="two">
+      <div class="panel panel--renter">
+        <h3>For renters</h3>
+        <ol class="steps">
+          <li><svg><use href="#i-search"/></svg><b>Browse traditional items.</b></li>
+          <li><svg><use href="#i-tick"/></svg><b>Find the item you need.</b></li>
+          <li><svg><use href="#i-chat"/></svg><b>Connect with the owner.</b></li>
+          <li><svg><use href="#i-calendar"/></svg><b>Arrange your rental.</b></li>
+        </ol>
+      </div>
+      <div class="panel panel--lender">
+        <h3>For lenders</h3>
+        <ol class="steps">
+          <li><svg><use href="#i-list"/></svg><b>List your traditional items.</b></li>
+          <li><svg><use href="#i-chat"/></svg><b>Connect with interested renters.</b></li>
+          <li><svg><use href="#i-calendar"/></svg><b>Arrange the rental.</b></li>
+          <li><svg><use href="#i-coin"/></svg><b>Earn by sharing your belongings.</b></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. WHY -->
+<section class="section section--dark" id="why">
+  <svg class="pattern" aria-hidden="true"><rect width="100%" height="100%" fill="url(#p-rosette)"/></svg>
+  <div class="wrap">
+    <h2 class="center">Why Choose Hela Hub?</h2>
+    <div class="why">
+      <article><svg><use href="#i-mask"/></svg><h3>Easy access</h3><p>Traditional Sri Lankan items are easy to find in one place.</p></article>
+      <article><svg><use href="#i-phone"/></svg><h3>Convenient rentals</h3><p>A simple rental experience from your phone.</p></article>
+      <article><svg><use href="#i-coin"/></svg><h3>Extra income</h3><p>Owners can earn additional income from items they already have.</p></article>
+      <article><svg><use href="#i-share"/></svg><h3>Shared resources</h3><p>Encourages the sharing of cultural resources.</p></article>
+      <article><svg><use href="#i-heart"/></svg><h3>Preserving heritage</h3><p>Helps preserve and celebrate Sri Lankan heritage.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. APP PREVIEW -->
+<section class="section" id="preview">
+  <div class="wrap">
+    <h2 class="center">See the App</h2>
+    <p class="center sub">Placeholders: add screenshots to <code>assets/screens/</code> and they appear automatically.</p>
+    <div class="shots">
+      <figure><div class="phone"><div class="screen" data-src="assets/screens/home.png"><span>Home screen</span></div></div><figcaption>Home</figcaption></figure>
+      <figure><div class="phone"><div class="screen" data-src="assets/screens/categories.png"><span>Browse categories</span></div></div><figcaption>Categories</figcaption></figure>
+      <figure class="mid"><div class="phone"><div class="screen" data-src="assets/screens/listings.png"><span>Item listings</span></div></div><figcaption>Listings</figcaption></figure>
+      <figure><div class="phone"><div class="screen" data-src="assets/screens/details.png"><span>Item details</span></div></div><figcaption>Details</figcaption></figure>
+      <figure><div class="phone"><div class="screen" data-src="assets/screens/profile.png"><span>User profile</span></div></div><figcaption>Profile</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. DOWNLOAD -->
+<section class="cta" id="download">
+  <img class="cta__bg" src="assets/images/celebration.jpg" alt="" loading="lazy">
+  <svg class="pattern" aria-hidden="true"><rect width="100%" height="100%" fill="url(#p-rosette)"/></svg>
+  <div class="wrap cta__in">
+    <h2>Your Next Cultural Experience Starts Here.</h2>
+    <p>Explore, share and celebrate the beauty of Sri Lankan heritage with Hela Hub.</p>
+    <div class="actions actions--center">
+      <!-- TODO: replace href="#download" with the real store links -->
+      <a class="btn btn--store" href="#download" data-store="android"><small>Download for</small>Android</a>
+      <a class="btn btn--store" href="#download" data-store="ios"><small>Download for</small>iOS</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 8. FOOTER -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <a class="brand" href="#home"><img src="assets/logo.jpeg" alt="Hela Hub logo" width="44" height="44"><span><b class="si">හෙළ හබ්</b><small>HELA HUB</small></span></a>
+      <p>The traditional rental space. A peer-to-peer platform for renting and lending Sri Lankan heritage items.</p>
+    </div>
+    <nav aria-label="Footer"><h4>Explore</h4><a href="#home">Home</a><a href="#about">About</a><a href="#categories">Categories</a><a href="#how">How It Works</a><a href="#download">Download</a></nav>
+    <div><h4>Contact</h4>
+      <p>[Email: hello@example.com]</p><p>[Phone: +94 XX XXX XXXX]</p><p>[Address: City, Sri Lanka]</p>
+      <div class="social">
+        <a href="#" aria-label="Facebook (placeholder)">f</a><a href="#" aria-label="Instagram (placeholder)">ig</a><a href="#" aria-label="TikTok (placeholder)">tt</a><a href="#" aria-label="YouTube (placeholder)">yt</a>
+      </div>
+    </div>
+  </div>
+  <p class="copy">© <span id="year">2026</span> Hela Hub. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
