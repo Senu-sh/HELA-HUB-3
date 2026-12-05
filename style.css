@@ -236,10 +236,3 @@ code{background:var(--sand);padding:.1rem .4rem;border-radius:6px;font-size:.9em
   .shots .screen{border-radius:14px;font-size:.62rem;padding:.4rem}
   .shots figcaption{font-size:.75rem;margin-top:.4rem}
 }
-/* ===== Phone: Categories + How it works fill one screen, so "Why Choose" starts on the next ===== */
-@media(max-width:560px){
-  #categories,#how{display:flex;flex-direction:column;justify-content:center;padding:.9rem 0}
-  #categories{min-height:calc((100vh - 68px)*.54);min-height:calc((100lvh - 68px)*.54)}
-  #how{min-height:calc((100vh - 68px)*.46);min-height:calc((100lvh - 68px)*.46)}
-  #categories h2,#how h2{font-size:1.35rem;margin-bottom:.8rem}
-}
